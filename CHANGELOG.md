@@ -1,3 +1,10 @@
+## [1.0.32](https://github.com/adobe/helix-deploy-plugin-webpack/compare/v1.0.31...v1.0.32) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency webpack to v5.113.0 ([#108](https://github.com/adobe/helix-deploy-plugin-webpack/issues/108)) ([33a04b4](https://github.com/adobe/helix-deploy-plugin-webpack/commit/33a04b4b1290a52a984fd13d0f4594588d9029c5))
+
 ## [1.0.31](https://github.com/adobe/helix-deploy-plugin-webpack/compare/v1.0.30...v1.0.31) (2026-11-17)
 
 
